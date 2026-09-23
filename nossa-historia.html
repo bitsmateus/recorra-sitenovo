@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quem somos · Recorrai</title>
+<meta name="description" content="Conheça o Recorrai: plataforma brasileira de régua de cobrança e recuperação de inadimplência via WhatsApp, e-mail e SMS, operada pela Nx Netscale LTDA.">
+<script src="support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:'Poppins',system-ui,sans-serif;color:#0A2E2A;background:#F5F3EE;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p,ul,li{margin:0;padding:0}
+ul{list-style:none}
+a{color:#14857C;text-decoration:none}
+a:hover{color:#22A45D}
+::selection{background:#22A45D;color:#fff}
+summary::-webkit-details-marker{display:none}
+input,select,button,textarea{font-family:inherit}
+.rc-dd{position:relative}
+.rc-menu{display:none;position:absolute;top:100%;left:50%;transform:translateX(-50%);padding-top:14px;min-width:250px;z-index:60}
+.rc-dd:hover .rc-menu,.rc-dd:focus-within .rc-menu{display:block}
+.rc-menu-inner{background:#fff;border-radius:14px;box-shadow:0 24px 60px -18px rgba(6,35,31,.45);padding:10px;display:flex;flex-direction:column}
+.rc-menu-inner a{display:block;padding:10px 14px;border-radius:9px;font-size:14px;font-weight:500;color:#0A2E2A;white-space:nowrap}
+.rc-menu-inner a:hover{background:rgba(34,164,93,.1);color:#14857C}
+.rc-det[open] .rc-chev{transform:rotate(180deg)}
+.rc-nav > .rc-dd > a,.rc-nav > a{white-space:nowrap}
+@media (max-width:1100px){
+.rc-flags{display:none !important}
+.rc-login{display:none !important}
+.rc-nav{gap:18px !important}
+}
+@media (max-width:980px){
+.rc-nav{display:none !important}
+}
+@media (max-width:900px){
+.rc-foot{grid-template-columns:1fr 1fr 1fr !important;gap:30px !important}
+}
+@media (max-width:768px){
+.rc-foot{grid-template-columns:1fr 1fr !important}
+.rc-foot-bot{flex-direction:column !important;align-items:flex-start !important}
+
+.rc-nav{display:none !important}
+.rc-2{grid-template-columns:1fr !important}
+.rc-3{grid-template-columns:1fr !important}
+.rc-4{grid-template-columns:1fr 1fr !important}
+.rc-pad{padding-left:18px !important;padding-right:18px !important;padding-top:48px !important;padding-bottom:48px !important}
+.rc-ctas{flex-direction:column !important}
+.rc-ctas a{width:100% !important;justify-content:center !important}
+header{padding:10px 14px !important}
+header > div{padding:9px 10px 9px 18px !important}
+.rc-login{display:none !important}
+}
+</style>
+<script>
+(function(){
+  var LABELS = {nome:'Nome', empresa:'Nome da empresa', whatsapp:'Número do WhatsApp', boletos:'Boletos emitidos por mês', porte:'Enquadramento por Porte', segmento:'Segmento', mensagem:'Mensagem', assunto:'Assunto', cliente:'Já é cliente da Recorrai', clientes_ativos:'Quantidade de clientes ativos', ramo:'Ramo do negócio', duvida:'Dúvida'};
+  document.addEventListener('submit', function(e){
+    var form = e.target;
+    if(!form || form.tagName !== 'FORM' || !form.hasAttribute('data-wa-form')) return;
+    e.preventDefault();
+    var lines = ['Olá! Vim do site do Recorrai.',''];
+    form.querySelectorAll('input[name], select[name], textarea[name]').forEach(function(el){
+      var v = (el.value||'').trim();
+      if(v) lines.push((LABELS[el.name]||el.name) + ': ' + v);
+    });
+    window.open('https://wa.me/5548936183353?text=' + encodeURIComponent(lines.join(String.fromCharCode(10))), '_blank');
+  });
+})();
+</script>
+</helmet>
+<div style="overflow-x:clip">
+<header style="position:sticky;top:0;z-index:50;background:#06231F;padding:14px 24px">
+  <div style="max-width:1160px;margin:0 auto;background:#fff;border-radius:100px;box-shadow:0 12px 34px -18px rgba(6,35,31,.5);padding:10px 12px 10px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px">
+    <a href="index.html" style="display:flex;align-items:center;gap:10px">
+      <img src="recorrai-logo-horizontal.svg" alt="Recorrai" style="height:26px;display:block">
+    </a>
+    <nav class="rc-nav" style="display:flex;align-items:center;gap:26px;flex:1;justify-content:center">
+      <div class="rc-dd">
+        <a href="index.html#recursos" style="color:#0A2E2A;font-weight:600;font-size:14.5px;display:inline-flex;align-items:center;gap:6px" style-hover="color:#14857C">Soluções <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top:1px"><polyline points="6 9.5 12 15.5 18 9.5"></polyline></svg></a>
+        <div class="rc-menu"><div class="rc-menu-inner">
+          <a href="regua-de-cobranca.html">Régua de cobrança inteligente</a>
+          <a href="agente-de-ia.html">Agente de IA de Cobrança</a>
+          <a href="crm-de-cobranca.html">CRM de Cobrança</a>
+          <a href="interface-whatsapp.html">Interface WhatsApp</a>
+          <a href="integracoes.html">Integrações</a>
+          <a href="planos.html">Planos</a>
+        </div></div>
+      </div>
+      <div class="rc-dd">
+        <a href="nossa-historia.html" style="color:#0A2E2A;font-weight:600;font-size:14.5px;display:inline-flex;align-items:center;gap:6px" style-hover="color:#14857C">Quem somos <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top:1px"><polyline points="6 9.5 12 15.5 18 9.5"></polyline></svg></a>
+        <div class="rc-menu"><div class="rc-menu-inner">
+          <a href="nossa-historia.html">Nossa História</a>
+          <a href="seguranca-e-lgpd.html">Segurança e LGPD</a>
+          <a href="central-de-ajuda.html">Central de Ajuda</a>
+          <a href="faq.html">Perguntas frequentes</a>
+          <a href="protecao-de-dados.html">Proteção de Dados e Segurança</a>
+          <a href="politica-de-chatbot-e-ia.html">Política de Chatbot e IA</a>
+          <a href="politica-de-privacidade.html">Política de Privacidade</a>
+          <a href="aviso-de-privacidade.html">Aviso de Privacidade</a>
+          <a href="termos-de-uso.html">Termos de Uso</a>
+          <a href="codigo-de-etica.html">Código de Ética</a>
+          <a href="politica-anticorrupcao.html">Política Anticorrupção</a>
+          <a href="politicas-da-meta.html">Políticas da Meta</a>
+        </div></div>
+      </div>
+      <div class="rc-dd">
+        <a href="contato.html" style="color:#0A2E2A;font-weight:600;font-size:14.5px;display:inline-flex;align-items:center;gap:6px" style-hover="color:#14857C">Contato <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" style="margin-top:1px"><polyline points="6 9.5 12 15.5 18 9.5"></polyline></svg></a>
+        <div class="rc-menu"><div class="rc-menu-inner">
+          <a href="seja-parceiro.html">Seja um parceiro</a>
+          <a href="fale-com-o-suporte.html">Fale com o suporte</a>
+          <a href="fale-com-especialista.html">Fale com o especialista</a>
+        </div></div>
+      </div>
+    </nav>
+    <div style="display:flex;align-items:center;gap:10px">
+      <div class="rc-flags" style="display:flex;align-items:center;gap:6px;margin-right:6px;line-height:0;font-size:0">
+        <a href="#" aria-label="Português" style="width:22px;height:16px;border-radius:3px;overflow:hidden;display:block;box-shadow:0 0 0 1px rgba(10,46,42,.18);transition:box-shadow .2s" style-hover="box-shadow:0 0 0 1.5px rgba(10,46,42,.4)"><svg viewBox="0 0 22 16" width="22" height="16" style="display:block"><rect width="22" height="16" fill="#009B3A"/><polygon points="11,2.2 19.6,8 11,13.8 2.4,8" fill="#FEDF00"/><circle cx="11" cy="8" r="3.1" fill="#002776"/><path d="M8.1 7a6.4 6.4 0 0 1 5.9 1.4" stroke="#fff" stroke-width=".8" fill="none"/></svg></a>
+        <a href="#" aria-label="Español" style="width:22px;height:16px;border-radius:3px;overflow:hidden;display:block;box-shadow:0 0 0 1px rgba(10,46,42,.18);transition:box-shadow .2s" style-hover="box-shadow:0 0 0 1.5px rgba(10,46,42,.4)"><svg viewBox="0 0 22 16" width="22" height="16" style="display:block"><rect width="22" height="16" fill="#C60B1E"/><rect y="4" width="22" height="8" fill="#FFC400"/></svg></a>
+        <a href="#" aria-label="English" style="width:22px;height:16px;border-radius:3px;overflow:hidden;display:block;box-shadow:0 0 0 1px rgba(10,46,42,.18);transition:box-shadow .2s" style-hover="box-shadow:0 0 0 1.5px rgba(10,46,42,.4)"><svg viewBox="0 0 22 16" width="22" height="16" style="display:block"><rect width="22" height="16" fill="#F2F2F2"/><g fill="#B22234"><rect width="22" height="1.23"/><rect y="2.46" width="22" height="1.23"/><rect y="4.92" width="22" height="1.23"/><rect y="7.38" width="22" height="1.23"/><rect y="9.84" width="22" height="1.23"/><rect y="12.3" width="22" height="1.23"/><rect y="14.77" width="22" height="1.23"/></g><rect width="9.5" height="8.6" fill="#3C3B6E"/></svg></a>
+      </div>
+      <a href="fale-com-especialista.html" style="background:#14857C;color:#fff;font-weight:700;font-size:14px;padding:12px 22px;border-radius:100px;white-space:nowrap" style-hover="filter:brightness(1.08)">Fale com o especialista</a>
+      <a href="planos.html" style="background:#22A45D;color:#fff;font-weight:700;font-size:14px;padding:12px 22px;border-radius:100px;display:inline-flex;align-items:center;gap:8px;white-space:nowrap" style-hover="filter:brightness(1.07)">Preços e Planos</a>
+    </div>
+  </div>
+</header>
+<section style="background:linear-gradient(130deg,#06231F 0%,#0A3D37 45%,#14857C 105%);color:#fff">
+  <div class="rc-pad" style="max-width:900px;margin:0 auto;padding:76px 24px 84px;text-align:center">
+    <span style="display:inline-block;background:rgba(34,164,93,.2);border:1px solid rgba(127,227,180,.3);color:#7FE0B0;font-family:'Poppins';font-weight:800;font-size:11px;letter-spacing:.08em;padding:8px 16px;border-radius:100px">QUEM SOMOS</span>
+    <h1 style="margin-top:20px;font-family:'Poppins';font-weight:800;font-size:clamp(32px,5vw,54px);line-height:1.05;letter-spacing:-.025em;color:#fff;text-wrap:pretty">Cobrança bem feita <span style="color:#7FE0B0">não precisa estragar a relação</span></h1>
+    <p style="margin-top:22px;font-size:18px;line-height:1.6;color:#CDE7DD;max-width:640px;margin-left:auto;margin-right:auto;text-wrap:pretty">O Recorrai nasceu de uma constatação simples: empresas que faturam por mensalidade perdem dinheiro não por falta de cliente, mas por falta de processo de cobrança.</p>
+    
+    <div class="rc-ctas" style="margin-top:32px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+      <a href="#demo" style="display:inline-flex;align-items:center;gap:10px;background:#22A45D;color:#fff;font-family:'Poppins';font-weight:700;font-size:15.5px;padding:17px 32px;border-radius:14px;box-shadow:0 16px 34px -14px rgba(34,164,93,.8)" style-hover="filter:brightness(1.06);transform:translateY(-1px)">Ver demonstração →</a>
+      <a href="fale-com-especialista.html" style="display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.08);color:#fff;font-family:'Poppins';font-weight:700;font-size:15.5px;padding:17px 32px;border-radius:14px;border:1px solid rgba(255,255,255,.28)" style-hover="background:rgba(255,255,255,.16)">Falar com especialista</a>
+    </div>
+  </div>
+</section><section style="background:linear-gradient(135deg,#123D38,#14857C)">
+  <div class="rc-4 rc-pad" style="max-width:1100px;margin:0 auto;padding:52px 24px;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center;color:#fff">
+    <div><div style="font-family:'Poppins';font-weight:800;font-size:clamp(30px,4vw,42px);letter-spacing:-.02em">500+</div><p style="margin-top:8px;font-size:13.5px;color:#CDE7DD">Clientes atendidos</p></div>
+    <div><div style="font-family:'Poppins';font-weight:800;font-size:clamp(30px,4vw,42px);letter-spacing:-.02em">4.0M</div><p style="margin-top:8px;font-size:13.5px;color:#CDE7DD">Cobranças processadas</p></div>
+    <div><div style="font-family:'Poppins';font-weight:800;font-size:clamp(30px,4vw,42px);letter-spacing:-.02em">70</div><p style="margin-top:8px;font-size:13.5px;color:#CDE7DD">Pontuação NPS</p></div>
+    <div><div style="font-family:'Poppins';font-weight:800;font-size:clamp(30px,4vw,42px);letter-spacing:-.02em">+50%</div><p style="margin-top:8px;font-size:13.5px;color:#CDE7DD">Recuperação média</p></div>
+  </div>
+</section><section style="background:#F5F3EE"><div class="rc-pad" style="max-width:1160px;margin:0 auto;padding:76px 24px">
+    <div style="text-align:center;max-width:740px;margin:0 auto 44px"><h2 style="font-family:'Poppins';font-weight:800;font-size:clamp(27px,4vw,42px);line-height:1.1;letter-spacing:-.02em;color:#0A2E2A;text-wrap:pretty">Por que existimos</h2></div>    <div style="max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:20px;font-size:16.5px;line-height:1.75;color:#3C4C43">
+      <p>Todo negócio com cobrança recorrente vive o mesmo ciclo: fecha o mês, olha o relatório e descobre que uma fatia do que era seu ficou parada na inadimplência. Alguém do time então para o que estava fazendo e vai caçar cliente por cliente no WhatsApp — cansativo, sem padrão, e ainda gera atrito.</p>
+      <p>A tecnologia para resolver isso já existia. O que faltava era juntar as peças de um jeito que o dono do negócio pudesse ligar em dias, não em meses: <b style="color:#0A2E2A">régua automática, canal que o cliente realmente lê, pagamento na própria mensagem e prova de que o aviso foi enviado</b>.</p>
+      <p>É isso que o Recorrai faz. Não vendemos um robô que dispara mensagem — entregamos uma operação de cobrança configurada, testada e aprovada por você antes de falar com qualquer cliente seu.</p>
+    </div>
+</div></section><section style="background:#EFECF6"><div class="rc-pad" style="max-width:1160px;margin:0 auto;padding:76px 24px">
+    <div style="text-align:center;max-width:740px;margin:0 auto 44px"><h2 style="font-family:'Poppins';font-weight:800;font-size:clamp(27px,4vw,42px);line-height:1.1;letter-spacing:-.02em;color:#0A2E2A;text-wrap:pretty">No que acreditamos</h2></div>    <div class="rc-3" style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+      <div style="background:#fff;border-top:3px solid #22A45D;border-radius:18px;padding:30px 26px;box-shadow:0 16px 40px -28px rgba(10,46,42,.55)"><h3 style="font-family:'Poppins';font-weight:700;font-size:18.5px;line-height:1.25;color:#0A2E2A">Fricção zero para quem paga</h3><p style="margin-top:11px;font-size:14.5px;line-height:1.6;color:#5B6B64">Se pagar é fácil, a maioria paga. Pix na própria mensagem, sem procurar boleto, sem ligar para a recepção.</p></div>
+      <div style="background:#fff;border-top:3px solid #22A45D;border-radius:18px;padding:30px 26px;box-shadow:0 16px 40px -28px rgba(10,46,42,.55)"><h3 style="font-family:'Poppins';font-weight:700;font-size:18.5px;line-height:1.25;color:#0A2E2A">Cobrar sem queimar o cliente</h3><p style="margin-top:11px;font-size:14.5px;line-height:1.6;color:#5B6B64">Tom gentil e humano por padrão. Cliente bem lembrado paga e continua cliente — cliente hostilizado cancela.</p></div>
+      <div style="background:#fff;border-top:3px solid #22A45D;border-radius:18px;padding:30px 26px;box-shadow:0 16px 40px -28px rgba(10,46,42,.55)"><h3 style="font-family:'Poppins';font-weight:700;font-size:18.5px;line-height:1.25;color:#0A2E2A">Processo, não esforço</h3><p style="margin-top:11px;font-size:14.5px;line-height:1.6;color:#5B6B64">Recuperação consistente vem de cadência configurada, não de alguém lembrando de cobrar quando sobra tempo.</p></div>
+      <div style="background:#fff;border-top:3px solid #22A45D;border-radius:18px;padding:30px 26px;box-shadow:0 16px 40px -28px rgba(10,46,42,.55)"><h3 style="font-family:'Poppins';font-weight:700;font-size:18.5px;line-height:1.25;color:#0A2E2A">Transparência de custo</h3><p style="margin-top:11px;font-size:14.5px;line-height:1.6;color:#5B6B64">Preço por clientes cobrados, e o custo de mensagem do WhatsApp cobrado direto pela Meta na sua conta. Nada escondido.</p></div>
+      <div style="background:#fff;border-top:3px solid #22A45D;border-radius:18px;padding:30px 26px;box-shadow:0 16px 40px -28px rgba(10,46,42,.55)"><h3 style="font-family:'Poppins';font-weight:700;font-size:18.5px;line-height:1.25;color:#0A2E2A">Prova de tudo</h3><p style="margin-top:11px;font-size:14.5px;line-height:1.6;color:#5B6B64">Cada aviso registrado com data e status de entrega. Se um dia precisar suspender ou negativar, você tem o histórico.</p></div>
+      <div style="background:#fff;border-top:3px solid #22A45D;border-radius:18px;padding:30px 26px;box-shadow:0 16px 40px -28px rgba(10,46,42,.55)"><h3 style="font-family:'Poppins';font-weight:700;font-size:18.5px;line-height:1.25;color:#0A2E2A">Implantação junto com você</h3><p style="margin-top:11px;font-size:14.5px;line-height:1.6;color:#5B6B64">A gente configura integração, templates e régua. Você aprova cada texto antes de ligar.</p></div>
+    </div>
+</div></section><section style="background:#F5F3EE"><div class="rc-pad" style="max-width:980px;margin:0 auto;padding:76px 24px">
+    <div style="text-align:center;max-width:740px;margin:0 auto 44px"><h2 style="font-family:'Poppins';font-weight:800;font-size:clamp(27px,4vw,42px);line-height:1.1;letter-spacing:-.02em;color:#0A2E2A;text-wrap:pretty">A empresa</h2></div>    <div style="display:flex;flex-direction:column;gap:13px;max-width:760px;margin:0 auto">
+      <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border-radius:13px;padding:16px 20px;box-shadow:0 10px 28px -24px rgba(10,46,42,.5)"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#22A45D;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin-top:1px">✓</span><span style="font-size:15px;line-height:1.55;color:#3C4C43"><b>Nx Netscale LTDA</b> — CNPJ 59.935.008/0001-92, empresa brasileira responsável pela plataforma Recorrai.</span></div>
+      <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border-radius:13px;padding:16px 20px;box-shadow:0 10px 28px -24px rgba(10,46,42,.5)"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#22A45D;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin-top:1px">✓</span><span style="font-size:15px;line-height:1.55;color:#3C4C43">Operamos como <b>Meta Business Partner</b>, com integração oficial à WhatsApp Cloud API.</span></div>
+      <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border-radius:13px;padding:16px 20px;box-shadow:0 10px 28px -24px rgba(10,46,42,.5)"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#22A45D;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin-top:1px">✓</span><span style="font-size:15px;line-height:1.55;color:#3C4C43">Atendemos negócios com cobrança recorrente ou parcelada: provedores, condomínios, clínicas, escolas, academias, associações, contabilidades e software por assinatura.</span></div>
+      <div style="display:flex;gap:13px;align-items:flex-start;background:#fff;border-radius:13px;padding:16px 20px;box-shadow:0 10px 28px -24px rgba(10,46,42,.5)"><span style="flex:none;width:22px;height:22px;border-radius:50%;background:#22A45D;color:#fff;display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;margin-top:1px">✓</span><span style="font-size:15px;line-height:1.55;color:#3C4C43">Contato direto: <b>contato@recorrai.com.br</b> e WhatsApp (48) 93618-3353.</span></div>
+    </div>
+</div></section><section id="demo" style="background:#0A2E2A;color:#EAF5F1">
+  <div class="rc-2 rc-pad" style="max-width:1160px;margin:0 auto;padding:76px 24px;display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center">
+    <div>
+      <h2 style="font-family:'Poppins';font-weight:800;font-size:clamp(28px,4vw,46px);line-height:1.06;letter-spacing:-.025em;color:#fff;text-wrap:pretty">Quer conhecer o Recorrai de perto?</h2>
+      <p style="margin-top:18px;font-size:17px;line-height:1.6;color:#A9C3B7;max-width:460px">Agende uma demonstração e veja a régua rodando com os números da sua empresa.</p>
+      <div style="margin-top:30px;display:flex;flex-wrap:wrap;gap:36px">
+        <div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'Poppins';font-weight:800;font-size:clamp(34px,4.6vw,48px);color:#7FE0B0;letter-spacing:-.02em">+50%</span><span style="font-size:14.5px;line-height:1.35;color:#CDE7DD">recuperação<br>média</span></div>
+        <div style="display:flex;align-items:baseline;gap:12px"><span style="font-family:'Poppins';font-weight:800;font-size:clamp(34px,4.6vw,48px);color:#7FE0B0;letter-spacing:-.02em">70</span><span style="font-size:14.5px;line-height:1.35;color:#CDE7DD">pontuação<br>NPS</span></div>
+      </div>
+    </div>
+    <div style="background:#123D38;border:1px solid rgba(127,227,180,.18);border-radius:20px;padding:clamp(24px,3vw,34px)">
+      <form data-wa-form><div style="display:flex;flex-direction:column;gap:16px">
+          <div><label style="display:block;font-size:14px;font-weight:600;color:#EAF5F1;margin-bottom:7px">Nome <span style="color:#FF8B8E">*</span></label><input name="nome" required style="width:100%;background:#0A2E2A;border:1px solid rgba(127,227,180,.22);border-radius:11px;padding:13px 14px;color:#fff;font-size:15px"></div>
+          <div><label style="display:block;font-size:14px;font-weight:600;color:#EAF5F1;margin-bottom:7px">Nome da empresa <span style="color:#FF8B8E">*</span></label><input name="empresa" required style="width:100%;background:#0A2E2A;border:1px solid rgba(127,227,180,.22);border-radius:11px;padding:13px 14px;color:#fff;font-size:15px"></div>
+          <div><label style="display:block;font-size:14px;font-weight:600;color:#EAF5F1;margin-bottom:7px">Número de WhatsApp <span style="color:#FF8B8E">*</span></label><input name="whatsapp" required style="width:100%;background:#0A2E2A;border:1px solid rgba(127,227,180,.22);border-radius:11px;padding:13px 14px;color:#fff;font-size:15px"></div>
+          <div><label style="display:block;font-size:14px;font-weight:600;color:#EAF5F1;margin-bottom:7px">Quantos boletos sua empresa emite mensalmente? <span style="color:#FF8B8E">*</span></label><select name="boletos" required style="width:100%;background:#0A2E2A;border:1px solid rgba(127,227,180,.22);border-radius:11px;padding:13px 14px;color:#fff;font-size:15px"><option value="">Selecione</option><option>Até 100</option><option>De 100 a 500</option><option>De 500 a 1.000</option><option>De 1.000 a 5.000</option><option>Acima de 5.000</option></select></div>
+          <button type="submit" style="width:100%;background:#22A45D;color:#fff;font-weight:700;font-size:16px;padding:15px;border-radius:12px;border:none;cursor:pointer;margin-top:4px" style-hover="filter:brightness(1.06)">Enviar</button>
+          <p style="font-size:12px;line-height:1.5;color:#7E958A">Ao enviar, você concorda com nossa <a href="politica-de-privacidade.html" style="color:#7FE0B0">Política de Privacidade</a> e com o tratamento dos seus dados conforme a LGPD.</p>
+      </div></form>
+    </div>
+  </div>
+</section>
+<a href="#demo" aria-label="Falar no WhatsApp" style="position:fixed;bottom:22px;right:22px;z-index:200;width:60px;height:60px;border-radius:50%;background:#25D366;box-shadow:0 12px 30px rgba(37,211,102,.45);display:flex;align-items:center;justify-content:center" style-hover="filter:brightness(1.05);transform:translateY(-2px)"><svg width="32" height="32" viewBox="0 0 24 24" fill="#fff"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.38 9.38 0 0 1-1.44-5.02c0-5.18 4.22-9.4 9.41-9.4 2.51 0 4.87.98 6.64 2.76a9.34 9.34 0 0 1 2.75 6.65c-.01 5.18-4.22 9.42-9.4 9.42zm8-17.42A11.32 11.32 0 0 0 12.04 1C5.8 1 .72 6.08.72 12.32c0 2 .52 3.95 1.52 5.67L.62 23.9l6.05-1.59a11.28 11.28 0 0 0 5.37 1.37h.01c6.24 0 11.32-5.08 11.32-11.32 0-3.03-1.18-5.87-3.32-8.01z"></path></svg></a>
+<footer style="background:linear-gradient(135deg,#06231F 0%,#0A3D37 55%,#14857C 130%);color:#CFE3DB">
+  <div class="rc-pad" style="max-width:1200px;margin:0 auto;padding:64px 24px 30px">
+    <div class="rc-foot" style="display:grid;grid-template-columns:1.2fr .95fr 1.25fr .9fr 1.1fr;gap:32px">
+
+      <div>
+        <span style="display:inline-flex;align-items:center;justify-content:center;width:72px;height:72px;background:#fff;border-radius:18px;box-shadow:0 14px 34px -18px rgba(0,0,0,.5)"><img src="recorrai-icon.svg" alt="Recorrai" style="width:40px;height:40px;display:block"></span>
+        <p style="margin-top:22px;font-size:14.5px;line-height:1.65;color:#CFE3DB;max-width:280px">Régua de cobrança automática com API oficial da Meta. A gente implementa, configura e treina o seu time.</p>
+        <div style="margin-top:26px;display:flex;gap:12px">
+        <a href="https://instagram.com/recorrai.com.br" target="_blank" rel="noopener" aria-label="Instagram" style="width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;color:#EAF5F1" style-hover="background:rgba(255,255,255,.2)"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+        <a href="https://wa.me/5548936183353" target="_blank" rel="noopener" aria-label="WhatsApp" style="width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;color:#EAF5F1" style-hover="background:rgba(255,255,255,.2)"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49 0 1.47 1.07 2.89 1.22 3.09.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.19 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.4 9.4 0 0 1-4.79-1.31l-.34-.2-3.56.93.95-3.47-.22-.36a9.38 9.38 0 0 1-1.44-5.02c0-5.18 4.22-9.4 9.41-9.4 2.51 0 4.87.98 6.64 2.76a9.34 9.34 0 0 1 2.75 6.65c-.01 5.18-4.22 9.42-9.4 9.42zm8-17.42A11.32 11.32 0 0 0 12.04 1C5.8 1 .72 6.08.72 12.32c0 2 .52 3.95 1.52 5.67L.62 23.9l6.05-1.59a11.28 11.28 0 0 0 5.37 1.37h.01c6.24 0 11.32-5.08 11.32-11.32 0-3.03-1.18-5.87-3.32-8.01z"></path></svg></a>
+        <a href="mailto:contato@recorrai.com.br" target="_blank" rel="noopener" aria-label="E-mail" style="width:44px;height:44px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center;color:#EAF5F1" style-hover="background:rgba(255,255,255,.2)"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4.5" width="20" height="15" rx="2.2"></rect><polyline points="2.8 6.6 12 13.4 21.2 6.6"></polyline></svg></a>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-family:'Poppins';font-weight:800;font-size:11.5px;letter-spacing:.11em;color:#7FE0B0;margin-bottom:18px">SOLUÇÕES</div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+        <a href="regua-de-cobranca.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Régua de cobrança inteligente</a>
+        <a href="agente-de-ia.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Agente de IA de Cobrança</a>
+        <a href="crm-de-cobranca.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">CRM de Cobrança</a>
+        <a href="interface-whatsapp.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Interface WhatsApp</a>
+        <a href="integracoes.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Integrações</a>
+        <a href="planos.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Planos</a>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-family:'Poppins';font-weight:800;font-size:11.5px;letter-spacing:.11em;color:#7FE0B0;margin-bottom:18px">QUEM SOMOS</div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+        <a href="nossa-historia.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Nossa História</a>
+        <a href="seguranca-e-lgpd.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Segurança e LGPD</a>
+        <a href="central-de-ajuda.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Central de Ajuda</a>
+        <a href="faq.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Perguntas frequentes</a>
+        <a href="protecao-de-dados.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Proteção de Dados e Segurança</a>
+        <a href="politica-de-chatbot-e-ia.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Política de Chatbot e IA</a>
+        <a href="politica-de-privacidade.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Política de Privacidade</a>
+        <a href="aviso-de-privacidade.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Aviso de Privacidade</a>
+        <a href="termos-de-uso.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Termos de Uso</a>
+        <a href="codigo-de-etica.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Código de Ética</a>
+        <a href="politica-anticorrupcao.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Política Anticorrupção</a>
+        <a href="politicas-da-meta.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Políticas da Meta</a>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-family:'Poppins';font-weight:800;font-size:11.5px;letter-spacing:.11em;color:#7FE0B0;margin-bottom:18px">CONTATO</div>
+        <div style="display:flex;flex-direction:column;gap:11px">
+        <a href="seja-parceiro.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Seja um parceiro</a>
+        <a href="fale-com-o-suporte.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Fale com o suporte</a>
+        <a href="fale-com-especialista.html" style="color:#CFE3DB;font-size:14.5px;line-height:1.5" style-hover="color:#7FE0B0">Fale com o especialista</a>
+        </div>
+      </div>
+
+      <div>
+        <div style="font-family:'Poppins';font-weight:800;font-size:11.5px;letter-spacing:.11em;color:#7FE0B0;margin-bottom:18px">NOSSA EMPRESA</div>
+        <div style="font-family:'Poppins';font-weight:800;font-size:15px;color:#fff;margin-bottom:16px">NX NETSCALE LTDA</div>
+        <div style="display:flex;flex-direction:column;gap:13px;font-size:14.5px;line-height:1.5;color:#CFE3DB">
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7FE0B0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><rect x="4" y="3" width="16" height="18" rx="2"></rect><line x1="8" y1="8" x2="16" y2="8"></line><line x1="8" y1="12" x2="16" y2="12"></line><line x1="8" y1="16" x2="12" y2="16"></line></svg><span style="white-space:nowrap">CNPJ 59.935.008/0001-92</span></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7FE0B0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><rect x="2" y="4.5" width="20" height="15" rx="2.2"></rect><polyline points="2.8 6.6 12 13.4 21.2 6.6"></polyline></svg><a href="mailto:contato@recorrai.com.br" style="color:#CFE3DB" style-hover="color:#7FE0B0">contato@recorrai.com.br</a></div>
+          <div style="display:flex;gap:11px;align-items:flex-start"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#7FE0B0" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><path d="M20 10.5c0 5.5-8 12-8 12s-8-6.5-8-12a8 8 0 0 1 16 0z"></path><circle cx="12" cy="10.2" r="2.8"></circle></svg><a href="https://wa.me/5548936183353" target="_blank" rel="noopener" style="color:#CFE3DB;white-space:nowrap" style-hover="color:#7FE0B0">(48) 93618-3353</a></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="rc-foot-bot" style="border-top:1px solid rgba(255,255,255,.14);margin-top:44px;padding-top:24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;font-size:13.5px;color:#A9C3B7">
+      <span>© 2026 NX Netscale LTDA • Todos os direitos reservados</span>
+      <span style="display:flex;align-items:center;gap:9px;flex-wrap:wrap"><a href="central-de-ajuda.html" style="font-weight:700;color:#fff" style-hover="color:#7FE0B0">Central de Ajuda</a><span style="opacity:.5">•</span><span>Cobrança recorrente automatizada</span><span style="opacity:.5">•</span><span>Parceiro oficial Meta</span></span>
+    </div>
+  </div>
+</footer>
+</div>
+</x-dc>
+<script data-dc-script type="text/plain"></script>
+</body>
+</html>
